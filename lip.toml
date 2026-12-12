@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Viablecobra/AirSwing"
+version = "3.4.0"
+
+[info]
+name = "AirSwing"
+description = "This Mod Helps you to punch/Attack the Air in Touch Controls by VCX 😉"
+tags = ["utility", "QoL", "combat"]
+logo = "https://raw.githubusercontent.com/Viablecobra/AirSwing/refs/heads/master/assets/AirSwing.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/AirSwing.mcmod"]
